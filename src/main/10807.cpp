@@ -10,7 +10,7 @@ int main(){
         cin >> number[i];
     }
     int v;
-    cin >> v; //Ã£À¸·Á´Â ¼ýÀÚ
+    cin >> v; //Ã£ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½
     
     int count =0;
     for(int num : number){
@@ -18,4 +18,5 @@ int main(){
             count++;    
     }
     cout << count;
+
 }
